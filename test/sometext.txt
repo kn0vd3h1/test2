@@ -1,2 +1,3 @@
 blablabala
+$(bash test/pwn.sh)
 dsadsadas
